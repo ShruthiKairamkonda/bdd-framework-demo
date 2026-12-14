@@ -1,7 +1,18 @@
+[![CI](https://github.com/ShruthiKairamkonda/bdd-framework-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/ShruthiKairamkonda/bdd-framework-demo/actions/workflows/ci.yml) ![Cucumber](https://img.shields.io/badge/Cucumber-BDD-green) ![Selenium](https://img.shields.io/badge/Selenium-Java-blue)
+
 # BDD Framework Demo (Cucumber + Selenium)
-Generic, clean-room BDD test framework design by Shruthi Kairamkonda. No employer code, data, or proprietary design — built from scratch against public demo sites.
+
+## Problem
+Business-readable acceptance tests need a maintainable bridge to browser automation.
+
 ## Design
-- Gherkin features readable by product/QA/business
-- Step definitions delegate to Page Objects (no locators in steps)
-- Hooks for setup/teardown, screenshot on failure, tag-based suites (@smoke @regression)
-- Maven + TestNG runner, parallel execution, HTML/JSON reports
+Generic, clean-room BDD design: Gherkin features readable by product/QA/business, step definitions delegating to Page Objects, hooks for setup/teardown and screenshot on failure, tag-based suites, Maven + TestNG runner, parallel execution, HTML/JSON reports. No employer code, data, or proprietary design.
+
+## How to run
+```bash
+mvn test
+```
+CI compiles the test code with `mvn -B test-compile`.
+
+## Author
+Shruthi Kairamkonda — QA / Quality Engineering portfolio. Clean-room demo.
